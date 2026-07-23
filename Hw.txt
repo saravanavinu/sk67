@@ -1,0 +1,36 @@
+// Program 1
+console.log("Hello, World!");
+
+// Program 2
+let name1 = "Saravana";
+let age1 = 21;
+let city1 = "Madurai";
+
+console.log("Name: " + name1);
+console.log("Age: " + age1);
+console.log("City: " + city1);
+
+// Program 3
+var name2 = "Saravana";
+let age2 = 21;
+const city2 = "Madurai";
+
+console.log(name2);
+console.log(age2);
+console.log(city2);
+
+// Program 4
+let a1 = 10;
+let b1 = 20;
+
+let sum = a1 + b1;
+console.log("Addition = " + sum);
+
+// Program 5
+let a2 = 20;
+let b2 = 10;
+
+console.log("Subtraction = " + (a2 - b2));
+console.log("Multiplication = " + (a2 * b2));
+console.log("Division = " + (a2 / b2));
+console.log("Remainder = " + (a2 % b2));
